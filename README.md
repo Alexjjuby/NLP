@@ -3,8 +3,8 @@ Natural Language Processing
 
 ## Project Structure
 
+```text
 project/
-│
 ├── Data/
 │   ├── Tiebreaker_Data/
 │   │   ├── Commentary_Dataset/
@@ -25,11 +25,9 @@ project/
 │   ├── CVP/
 │   ├── Scraping/
 │   ├── Perplexity/
-│   │
 │   ├── Annotation/
 │   │   ├── Experiment_Script/
 │   │   └── Bradley_Terry_Script/
-│   │
 │   └── Analysis/
 │       ├── Analysis_Script/
 │       └── Plotting_Script/
@@ -37,3 +35,4 @@ project/
 └── Results/
     ├── Model_Comparison_Table/
     └── Plots/
+```
