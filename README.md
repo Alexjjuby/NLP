@@ -1,7 +1,7 @@
 # NLP
 Natural Language Processing
 
-## Structure
+Structure
 - Data
     - Tiebreaker Data
         - Commentary Dataset
