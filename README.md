@@ -14,8 +14,8 @@ The following repository is organized as such:
 
 | Folder/File   | Description   |
 | ------------- | ------------- |
-| ```data/```   | contains the datasets used for annotation, created csv files and the like |
-| ```results/```  | contains results and figures from the analysis  |
+| ```Data/```   | contains the datasets used for annotation, created csv files and the like |
+| ```Results/```  | contains results and figures from the analysis  |
 | ```Scripts/```  | python and R scripts related to the project  |
 
 
