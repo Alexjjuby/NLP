@@ -1,0 +1,752 @@
+[
+  {
+    "question": "She has a bit of a unique style, the flat backhand, the kind of loopy forehand, the drop shots, the lobs, all that. You have played her now five times. Can you kind of break down her game a little bit, what makes her a tricky opponent?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "On the first match point, a double fault. You get a second one, ace down the T. What happened in between the two?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "And was it a conscious plan to attack Johanna's first serve as well as the second serve?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You said you didn't serve well, but at times you had a couple of slice serves out wide from the right side. It's not something we see you do that much. I was just wondering if that's something you have added or you're training on?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You play a very exciting game, lots of serve/volley, dropshots, that kind of thing. How much is that a tactic you take into the match and how much do you just play by instinct?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You have great records versus Djokovic and now Medvedev on hard courts. They are typically players who like to stay in the rallies long and make the other players miss. How do you find weaknesses in those guys' game and are able to beat them at the baseline game kind of?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "What are your thoughts on how often Serena came to net and how often she used the dropshot?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "We always like to see here at Wimbledon someone who serves and volleys as much as you do. Do you think the way the grass and the balls play, is it still fast enough for people to be able to serve/volley?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Returning serve. You stand very far apart with your legs. What does that bring to your return game?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "There was a lot of frustration with calls in the match. How tough was it to play on a court without Hawk-Eye?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You used that chip forehand slice approach a number of times today, and the backhand seemed to have a tough time. These guys who are 6'4\", 6'5\" and taller, do you find you personally are using those chip and slice shots more to give them trouble?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Have you ever hit a backhand volley like that before, that spins back?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You made quite a lot adjustments in your position and where to return the serve, the second serve. Did you plan to make that change before the match, or did you have to change throughout the match by reading what Hubi was doing?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Sorry for asking this question. Your play style is quite unique, in a good way. You have a huge kick serve and dropshots, slices. How did you develop that kind of play style?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "While it's always challenging to play someone for the first time, what adjustments, if any, did you make in the third as he grew more confident, especially with the backhand slice and the dropshot?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You lost three service games in the second set. What was your mindset going into the tiebreaker?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "After the first set, did you string your racquet with a lower tension?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You mentioned about that drive volley and about maybe wanting to come to the net before. But you seemed content, your forehand was great and very accurate. Was that the reason you didn't come in because you felt more comfortable hitting forehands corner to corner?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "When you're breakpoint down, you hit your first serve long, where does the instinct to hit a 106 mile-an-hour second serve come from?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You mentioned the forehand. The match point after sort of a tight tiebreak, you're going after your forehand, running around it, how important was it for you to go for it?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "In the first set you made a lot of key volleys, drop volleys in particular. I know you love being at the net, but what is the challenge of getting there on grass today at a time when people say it's slowed down, more favors baseliners?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You mentioned how well-suited your game is for grass. I'm interested in your movement. What do you focus on moving on grass as opposed to clay and hard court?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Is it maybe smaller steps or something like that, the footwork on grass compared to clay?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Did you feel the advantage you would have today would be your serve and more power with your groundstrokes?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "If you were to play Nadal, it will be your backhand against his forehand. Do you think that's even more difficult on clay?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Emma said she had to have her team restring. It took 20 minutes. Do you have a racquet ready with different strings?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "That first-serve percentage dropped a bit and the unforced errors came in. What happened?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Obviously a tight first set until the break. You were trading backhand to backhand rallies in the first set. As the match wore on, more cross-court forehand. Was that conscious, a light bulb in your head?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Botic served I think nine aces in the first set. What is difficult about his serve to return?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You talked about how happy you are with your serve in your post-match interview on court. Your first serve percentage is up this year. With regards to specifically your ball toss, what kind of tweaks have you made in that aspect?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "There was a couple of games there where you were facing a couple of break points and you were able to get some big first serves in some timely moments. How do you find that rhythm back on your serve in such a tight moment of the game?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "In the last matches you used lots of dropshots, volleys, but not in this final. Why?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Wondering about your forehand and how that shot has developed. You have a lot of variety on it in terms of the slice, the dropshot, heavy topspin. How have those different shots developed in your forehand?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Elena was more effective behind her second serve than her first. From a technical standpoint, what was it about her serve, particularly the second serve, that made it hard to return at times in the first set, and how did you adjust as the match went on?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "As a returner, have you ever tried to stand far back to return serves?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Is it particularly tough to play a left-hander when you're switching surfaces from clay to grass?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Second set, serving for it, dropped serve and got tight all over again. What was happening there?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You had a couple of really good lobs over Elena, which is not easy, given how tall she is. What inspires the decision to go for the lob versus a passing shot for you?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "How exactly does it feel to be serving at 5-1 in a slam semifinal and then to see your opponent returning your first serve from inside the baseline, slicing everything?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "I notice you out-aced Ben today. Obviously he wasn't his best. But you also hit 10 double faults, 15 aces. Wondering if you're consciously trying to go for more on your serve and how that plays into your strategy?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "I wanted to ask, regarding the match, in the second set you had a few match points at 5-3, and then at 5-4 you were serving, and then it got pushed to the tiebreak. So what were your thoughts during that momentum shift, and how did you pull yourself through that?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Talking about your serve, are there any specific changes you have to make when serving on grass as opposed to other surfaces?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You had 20 aces today. How important is that serve on this surface in these conditions?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Against Putintseva, forehand or backhand, which was the side you felt like you could attack more?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "I have to ask about the underarm serve in the final game. What was going through your mind when you did that?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Today you decided to stay quite close to the baseline returning the first serve and you chose to take a few steps back returning the second serve. Can you talk us through the reason for your choice?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "According to the stats, you played serve-volley the most among the women's players. Is that part of your game?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Dominic said before that his backhand down the line against you is almost impossible to play on clay, whereas in hard courts indoors it's easier and he seemed to do a lot of damage with this shot today. Could you elaborate on this weapon against you, which it seems like it's very important?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Final game, you missed the two forehands into the net, she hits a forehand, you're down Love-40. What do you tell yourself, because the response was pretty emphatic?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Do you think a two-handed backhand is easier in these conditions, in the wind, than a single-handed backhand?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "At 5-3 in the decider, you're serving for one of the biggest victories in your career. You serve and rush to the net on clay against Rafa. Can you tell us what was the exact time when you made that very successful decision?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "With your game, does it feel appropriate to win match point on a dropshot?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "You had quite a few 30-Alls and deuces on Novak's service games. You only managed to open up two break points. Were you disappointed on how you played on the pressure points, specifically on his serve?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Tactically you were going down the line quite a lot in the extended rallies rather than just going crosscourt. I wonder if that was part of the game plan. Did things shift as the match went on?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Was it a specific tactical decision to come into the net as early as you were in the rallies, to not have to get stuck, just giving her rhythm and rallying from the baseline all day long?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "What is the best first serve and the best second serve you have faced?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "There was a time in the match when he went to a baseline strategy. When he went back to net play, you started breaking him again. Were you surprised he went back to his serve and volley?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "7-6, 7-6 today. How do you go about managing tiebreakers against someone as big serving as Reilly?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Not a lot of players play like Jenny, heavy topspin. How do you adjust to that in the wind?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Looking at the numbers from today's match, you won 73% of your first-serve points. You also won 68% of your second-serve return points. How important was it to play first-strike tennis against Sebastian, and what did you do to be the aggressor in the majority of rallies?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Have you ever warmed up against somebody who starts at the net with volleys?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "When you were serving at 5-2 in the tiebreaker, Nick said afterwards he was already preparing the fifth set. What were you thinking when you had the two serves?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "Have you made much technical changes for the grass, groundstrokes, shortening your swing a bit?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "What were your thoughts when you served at 130 kilometers in the tiebreak, the second serve?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "What were you thinking when she hit that second serve ace on your first match point?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "After some struggles in your first match against Magdalena in the first set serving, your first-serve percentage has been over 60% in four of the six sets since. How have you been able to establish more consistency in your first serve, and how key has that been for you to make this run?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "What is the key to playing around a player whose game is built around a backhand slice?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "A lot of talk about Ashleigh Barty's backhand slice. What is it like to come up against it?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "3-All, he's serving, 15-40, it's double breakpoint, you hit an incredible reflex sprawling volley, and it just felt like all the momentum went your way. Did you feel the significance that we all felt out there to that point, or was it just another point?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You hit 24 aces but 10 double faults. Was your service game more inconsistent than you would have liked?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "You talked about your physical condition. Your opponent has a very unique slice, backhand slice. How did you adjust?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "How does playing on grass affect your serving strategy and execution, if at all?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "The dropshot on Simona's second serve, what was going through your mind when you did that?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Now you seem comfortable with hitting backhands with your two hands. But as you said, you used to hit one-hand slice with your backhand. So when did you start getting your confidence back with your two-hand backhand?",
+    "gender": "M",
+    "group": "on-court"
+  },
+  {
+    "question": "How different did you feel when you were a game away, when she was serving for it, versus how you were playing at the start of the tiebreak when you saw three match points come and go?",
+    "gender": "F",
+    "group": "on-court"
+  },
+  {
+    "question": "Ohio is known for the Graeter's ice cream. Do you have a favorite flavor?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "How did you find this French restaurant that you've been going to?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "What video games are keeping you occupied at the moment?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I'm curious, what's your favorite Michael Jackson song?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "What song comes to mind when you think of Paris, of France?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Do you still read the news about Lebanon right now?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "On the point of Indigenous art, have you delved into collecting any art?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Why have you got no social media accounts?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "The last few months you've also been big on TikTok. I'm curious, how comfortable are you at dancing on camera?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "What's the best thing you have eaten at the Food Truck Festival in Lausanne?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "A fashion thing. When and why did you start wearing a backwards cap, and what do you like about it?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "You have spoken about presents and gifts and birthday presents and wishes, et cetera. What would be the ultimate present you'd like to buy for yourself or get for yourself?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I know you released music recently. What has been the reaction like from the public in general?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "How was the experience of the dinner in the sky yesterday?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "In your golf is it your approach game that's best or your driving?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "So going back to you being a singer in a band, what is your go-to karaoke song?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "If you were going to make music, what would it be about?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "What is the name of your dog?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "If you had to eat one food for the rest of your life, what would that food be?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "What response have you gotten from other people about your haircut, and does it matter to you?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "The television program that you recorded with Bear Grylls was on British television last night. I take it you've seen it. Are you happy with it?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "When did you become so passionate about American football?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Speaking of basketball, did you ever, with your father's influence, did you play, did you like basketball as a kid or no?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Where are you and Dasha getting the best coffee in Sydney?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "If you were speaking to someone who had never watched football before, what would you say to them to convince them that they should support Chelsea?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "I'm curious, how much of a fashion inspiration is your mom?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I was going to ask you about your fatherhood. Is Mayla watching and recognizing you on the screen?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Do you listen to music while you work on Lego?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Why were you called grandpa in college?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Could you name me one Czech song that we could go and check out?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Do you have homework to do on the road?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Speaking of chocolate, what are you going to do for your birthday tomorrow?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "The U.S. women's soccer team today filed a lawsuit over wage discrimination. As someone who has been passionate about issues like that, what's your message to them as they start this process?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I read about you that you're half Bulgarian. You have been there. What do you remember about that country?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I saw in Wikipedia, and I don't know if this is true, that your dad owns or owned an ice cream factory. Is that right?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "You talked about going out to the Hamptons, having the fishing excursion. Is that the biggest fishing experience you've had?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "How come you didn't end up playing golf?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "I don't know if someone asked you this before, but what tattoo did you actually get in Paris?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I've seen you on YouTube playing guitar. Do you have the guitar with you?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "As someone who follows football and other sports, what is your reaction to Colin Kaepernick's statement with not standing for the National Anthem?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "You said the other day your husband was at home looking after the cat. Will you be able to get a cat sitter?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I had a holiday in Romania last fall. I just loved it. Where would you recommend somebody go to in Romania?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Are you still pursuing a master's degree?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "I think you got your driving license at the end of last year, right?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Rublev was saying you like to read a lot. Can you tell us what do you like to read and what has been your most inspirational book you loved?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "I read that you were once in a One Direction covers band. Is that right?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Do you listen to a lot of podcasts?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "What made you choose sausage dogs?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Would you have grown up speaking Ukrainian with your parents to start with and then English at school?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "What was the most interesting thing in the Museum of the Future that you visited?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "There was a mention on the telecast about where you've gone for some meals in New York, dinners. What has been your approach to the New York restaurant scene?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "I have to ask these Australian questions. What stays with you when you think about your childhood here?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Just out of curiosity, going back to the question about which country you'd represent, how many languages do you speak?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "How many credits and classes do you have left for your degree?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "What have you seen lately on Netflix that you really like?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "You have lots of interesting thoughts, and you always ask some interesting questions on social media. What is the biggest question in your life right now that you are searching for the answer for?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "During the waiting hours in the airports, do you read a lot of books?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Happy Birthday. Now that you're no longer a teenager, I'm curious how much do you feel like an adult and how much do you still feel like a kid?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "So there was a nice event in Pittsburgh that you participated in a while ago. What was the best part of your wedding?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "How do you compare Italian pizza and New York or Chicago style pizza?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Do you feel your personality vibes with fast cities or do you prefer something calmer?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "If you could invite three guys to a dinner anywhere to have a good dinner and learn some stuff or enjoy, who would you invite?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "What did you have for breakfast?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Did you see the video of Victor Wembanyama playing football?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "When we last caught up with you in Lexington, I believe you were about ready to give a speech in your college class. How did that turn out for you?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Is your book done or how is your progress on that?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "What things have you been reading or watching or been listening to that formed how you think about racial and social justice?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "You say professional ballroom dancing. Did you perform in shows, that sort of thing?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Where are you going on holiday?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "So are you a cat person, not a dog person?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "What's your favorite thing about Melbourne?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Just what do you think was the most valuable thing you learned from your months in college in America?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "Can I just ask you what you thought of the \"Barbie\" movie?",
+    "gender": "F",
+    "group": "off-court"
+  },
+  {
+    "question": "Which is your football team?",
+    "gender": "M",
+    "group": "off-court"
+  },
+  {
+    "question": "What are you reading at the moment?",
+    "gender": "F",
+    "group": "off-court"
+  }
+]

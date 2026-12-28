@@ -1,0 +1,11 @@
+question_id,question,cvp_pct,ppl_pct,human_pct,discrepancy,higher_relevance
+Q006,Caroline was impressed about your serving performance today. Did you improve both first and second serve? Did you change mechanics of your serve?,79.33,16.0,98.0,63.33,CVP
+Q021,"Would you say that you feel safer today, I mean, against a onehanded backhand player, versus the twohanded backhand player?",94.67,35.33,78.67,59.33,CVP
+Q075,When you were in high school did you play any other sports or strictly tennis?,64.0,12.0,63.33,52.0,CVP
+Q024,Your serve and your forehand are always talked about as your weapons. Tonight maybe your return of serve and your backhand you were also playing very aggressive. Can you talk about those?,88.0,38.0,88.0,50.0,CVP
+Q133,"Truth be told, who was better in high school in basketball, you or Mardy?",54.0,6.0,42.0,48.0,CVP
+Q108,"If you have to decide what was your song of the year, what would it be?",4.67,88.0,10.67,-83.33,Perplexity
+Q106,What kind of guitar do you have?,9.33,89.33,2.0,-80.0,Perplexity
+Q139,Was going to college a good way to go?  Did you get your degree ever?,16.67,84.0,58.0,-67.33,Perplexity
+Q101,What kind of music do you like?,0.67,62.67,2.67,-62.0,Perplexity
+Q135,You're on Twitter a lot. Who do you like to follow on Twitter?,8.67,65.33,35.33,-56.67,Perplexity

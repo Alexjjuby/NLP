@@ -1,0 +1,5405 @@
+{
+  "instructions": "Coordinator template. Assign your 150 interview questions to Q001 through Q150 once. Show each annotator only the two texts in their assigned order, with the agreed annotation prompt. Record the chosen question ID in winner_id. The name Sam is a placeholder for your third annotator.",
+  "assignments": [
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 1,
+      "left_id": "Q002",
+      "right_id": "Q088",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 2,
+      "left_id": "Q042",
+      "right_id": "Q120",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 3,
+      "left_id": "Q032",
+      "right_id": "Q030",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 4,
+      "left_id": "Q095",
+      "right_id": "Q055",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 5,
+      "left_id": "Q134",
+      "right_id": "Q110",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 6,
+      "left_id": "Q100",
+      "right_id": "Q090",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 7,
+      "left_id": "Q074",
+      "right_id": "Q023",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 8,
+      "left_id": "Q112",
+      "right_id": "Q011",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 9,
+      "left_id": "Q135",
+      "right_id": "Q091",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 10,
+      "left_id": "Q082",
+      "right_id": "Q131",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 11,
+      "left_id": "Q087",
+      "right_id": "Q137",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 12,
+      "left_id": "Q128",
+      "right_id": "Q123",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 13,
+      "left_id": "Q109",
+      "right_id": "Q033",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 14,
+      "left_id": "Q111",
+      "right_id": "Q062",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 15,
+      "left_id": "Q014",
+      "right_id": "Q149",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 16,
+      "left_id": "Q027",
+      "right_id": "Q072",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 17,
+      "left_id": "Q108",
+      "right_id": "Q049",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 18,
+      "left_id": "Q138",
+      "right_id": "Q073",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 19,
+      "left_id": "Q075",
+      "right_id": "Q127",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 20,
+      "left_id": "Q017",
+      "right_id": "Q020",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 21,
+      "left_id": "Q103",
+      "right_id": "Q052",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 22,
+      "left_id": "Q076",
+      "right_id": "Q150",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 23,
+      "left_id": "Q107",
+      "right_id": "Q122",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 24,
+      "left_id": "Q102",
+      "right_id": "Q064",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 25,
+      "left_id": "Q143",
+      "right_id": "Q084",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 26,
+      "left_id": "Q117",
+      "right_id": "Q145",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 27,
+      "left_id": "Q085",
+      "right_id": "Q096",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 28,
+      "left_id": "Q067",
+      "right_id": "Q089",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 29,
+      "left_id": "Q078",
+      "right_id": "Q057",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 30,
+      "left_id": "Q039",
+      "right_id": "Q080",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 31,
+      "left_id": "Q130",
+      "right_id": "Q053",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 32,
+      "left_id": "Q070",
+      "right_id": "Q019",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 33,
+      "left_id": "Q125",
+      "right_id": "Q016",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 34,
+      "left_id": "Q097",
+      "right_id": "Q047",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 35,
+      "left_id": "Q021",
+      "right_id": "Q093",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 36,
+      "left_id": "Q063",
+      "right_id": "Q061",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 37,
+      "left_id": "Q037",
+      "right_id": "Q086",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 38,
+      "left_id": "Q148",
+      "right_id": "Q043",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 39,
+      "left_id": "Q121",
+      "right_id": "Q077",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 40,
+      "left_id": "Q099",
+      "right_id": "Q147",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 41,
+      "left_id": "Q013",
+      "right_id": "Q092",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 42,
+      "left_id": "Q126",
+      "right_id": "Q045",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 43,
+      "left_id": "Q144",
+      "right_id": "Q009",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 44,
+      "left_id": "Q054",
+      "right_id": "Q031",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 45,
+      "left_id": "Q046",
+      "right_id": "Q104",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 46,
+      "left_id": "Q001",
+      "right_id": "Q060",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 47,
+      "left_id": "Q106",
+      "right_id": "Q034",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 48,
+      "left_id": "Q022",
+      "right_id": "Q036",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 49,
+      "left_id": "Q094",
+      "right_id": "Q024",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 50,
+      "left_id": "Q140",
+      "right_id": "Q040",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 51,
+      "left_id": "Q028",
+      "right_id": "Q041",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 52,
+      "left_id": "Q056",
+      "right_id": "Q007",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 53,
+      "left_id": "Q005",
+      "right_id": "Q025",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 54,
+      "left_id": "Q003",
+      "right_id": "Q083",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 55,
+      "left_id": "Q146",
+      "right_id": "Q139",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 56,
+      "left_id": "Q133",
+      "right_id": "Q136",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 57,
+      "left_id": "Q101",
+      "right_id": "Q050",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 58,
+      "left_id": "Q081",
+      "right_id": "Q118",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 59,
+      "left_id": "Q141",
+      "right_id": "Q114",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 60,
+      "left_id": "Q029",
+      "right_id": "Q124",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 61,
+      "left_id": "Q012",
+      "right_id": "Q066",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 62,
+      "left_id": "Q105",
+      "right_id": "Q051",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 63,
+      "left_id": "Q065",
+      "right_id": "Q113",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 64,
+      "left_id": "Q059",
+      "right_id": "Q098",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 65,
+      "left_id": "Q044",
+      "right_id": "Q004",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 66,
+      "left_id": "Q008",
+      "right_id": "Q129",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 67,
+      "left_id": "Q068",
+      "right_id": "Q058",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 68,
+      "left_id": "Q015",
+      "right_id": "Q071",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 69,
+      "left_id": "Q010",
+      "right_id": "Q115",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 70,
+      "left_id": "Q132",
+      "right_id": "Q079",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 71,
+      "left_id": "Q069",
+      "right_id": "Q142",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 72,
+      "left_id": "Q018",
+      "right_id": "Q119",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 73,
+      "left_id": "Q006",
+      "right_id": "Q026",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 74,
+      "left_id": "Q048",
+      "right_id": "Q038",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 1,
+      "trial": 75,
+      "left_id": "Q116",
+      "right_id": "Q035",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 1,
+      "left_id": "Q057",
+      "right_id": "Q147",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 2,
+      "left_id": "Q129",
+      "right_id": "Q115",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 3,
+      "left_id": "Q127",
+      "right_id": "Q029",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 4,
+      "left_id": "Q113",
+      "right_id": "Q058",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 5,
+      "left_id": "Q024",
+      "right_id": "Q026",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 6,
+      "left_id": "Q067",
+      "right_id": "Q097",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 7,
+      "left_id": "Q005",
+      "right_id": "Q064",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 8,
+      "left_id": "Q083",
+      "right_id": "Q035",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 9,
+      "left_id": "Q078",
+      "right_id": "Q128",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 10,
+      "left_id": "Q089",
+      "right_id": "Q007",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 11,
+      "left_id": "Q130",
+      "right_id": "Q116",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 12,
+      "left_id": "Q063",
+      "right_id": "Q033",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 13,
+      "left_id": "Q076",
+      "right_id": "Q124",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 14,
+      "left_id": "Q023",
+      "right_id": "Q096",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 15,
+      "left_id": "Q112",
+      "right_id": "Q085",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 16,
+      "left_id": "Q122",
+      "right_id": "Q110",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 17,
+      "left_id": "Q093",
+      "right_id": "Q061",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 18,
+      "left_id": "Q079",
+      "right_id": "Q111",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 19,
+      "left_id": "Q014",
+      "right_id": "Q074",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 20,
+      "left_id": "Q108",
+      "right_id": "Q071",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 21,
+      "left_id": "Q013",
+      "right_id": "Q141",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 22,
+      "left_id": "Q003",
+      "right_id": "Q009",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 23,
+      "left_id": "Q092",
+      "right_id": "Q145",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 24,
+      "left_id": "Q038",
+      "right_id": "Q039",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 25,
+      "left_id": "Q100",
+      "right_id": "Q086",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 26,
+      "left_id": "Q016",
+      "right_id": "Q120",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 27,
+      "left_id": "Q069",
+      "right_id": "Q001",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 28,
+      "left_id": "Q054",
+      "right_id": "Q081",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 29,
+      "left_id": "Q094",
+      "right_id": "Q070",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 30,
+      "left_id": "Q133",
+      "right_id": "Q109",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 31,
+      "left_id": "Q059",
+      "right_id": "Q101",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 32,
+      "left_id": "Q073",
+      "right_id": "Q140",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 33,
+      "left_id": "Q049",
+      "right_id": "Q104",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 34,
+      "left_id": "Q105",
+      "right_id": "Q149",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 35,
+      "left_id": "Q027",
+      "right_id": "Q125",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 36,
+      "left_id": "Q028",
+      "right_id": "Q106",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 37,
+      "left_id": "Q045",
+      "right_id": "Q041",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 38,
+      "left_id": "Q099",
+      "right_id": "Q051",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 39,
+      "left_id": "Q146",
+      "right_id": "Q015",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 40,
+      "left_id": "Q032",
+      "right_id": "Q075",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 41,
+      "left_id": "Q062",
+      "right_id": "Q082",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 42,
+      "left_id": "Q088",
+      "right_id": "Q084",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 43,
+      "left_id": "Q055",
+      "right_id": "Q107",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 44,
+      "left_id": "Q050",
+      "right_id": "Q020",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 45,
+      "left_id": "Q072",
+      "right_id": "Q025",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 46,
+      "left_id": "Q077",
+      "right_id": "Q044",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 47,
+      "left_id": "Q036",
+      "right_id": "Q134",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 48,
+      "left_id": "Q136",
+      "right_id": "Q103",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 49,
+      "left_id": "Q053",
+      "right_id": "Q068",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 50,
+      "left_id": "Q126",
+      "right_id": "Q087",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 51,
+      "left_id": "Q123",
+      "right_id": "Q080",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 52,
+      "left_id": "Q011",
+      "right_id": "Q138",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 53,
+      "left_id": "Q090",
+      "right_id": "Q060",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 54,
+      "left_id": "Q135",
+      "right_id": "Q148",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 55,
+      "left_id": "Q131",
+      "right_id": "Q121",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 56,
+      "left_id": "Q150",
+      "right_id": "Q102",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 57,
+      "left_id": "Q117",
+      "right_id": "Q056",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 58,
+      "left_id": "Q143",
+      "right_id": "Q052",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 59,
+      "left_id": "Q040",
+      "right_id": "Q139",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 60,
+      "left_id": "Q018",
+      "right_id": "Q012",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 61,
+      "left_id": "Q144",
+      "right_id": "Q042",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 62,
+      "left_id": "Q142",
+      "right_id": "Q031",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 63,
+      "left_id": "Q019",
+      "right_id": "Q017",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 64,
+      "left_id": "Q065",
+      "right_id": "Q118",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 65,
+      "left_id": "Q008",
+      "right_id": "Q037",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 66,
+      "left_id": "Q002",
+      "right_id": "Q004",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 67,
+      "left_id": "Q137",
+      "right_id": "Q006",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 68,
+      "left_id": "Q043",
+      "right_id": "Q010",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 69,
+      "left_id": "Q098",
+      "right_id": "Q114",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 70,
+      "left_id": "Q091",
+      "right_id": "Q030",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 71,
+      "left_id": "Q034",
+      "right_id": "Q066",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 72,
+      "left_id": "Q119",
+      "right_id": "Q048",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 73,
+      "left_id": "Q132",
+      "right_id": "Q022",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 74,
+      "left_id": "Q047",
+      "right_id": "Q095",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 2,
+      "trial": 75,
+      "left_id": "Q046",
+      "right_id": "Q021",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 1,
+      "left_id": "Q129",
+      "right_id": "Q132",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 2,
+      "left_id": "Q044",
+      "right_id": "Q114",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 3,
+      "left_id": "Q138",
+      "right_id": "Q018",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 4,
+      "left_id": "Q014",
+      "right_id": "Q093",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 5,
+      "left_id": "Q043",
+      "right_id": "Q080",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 6,
+      "left_id": "Q066",
+      "right_id": "Q097",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 7,
+      "left_id": "Q111",
+      "right_id": "Q133",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 8,
+      "left_id": "Q121",
+      "right_id": "Q125",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 9,
+      "left_id": "Q095",
+      "right_id": "Q065",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 10,
+      "left_id": "Q105",
+      "right_id": "Q116",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 11,
+      "left_id": "Q124",
+      "right_id": "Q032",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 12,
+      "left_id": "Q003",
+      "right_id": "Q034",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 13,
+      "left_id": "Q088",
+      "right_id": "Q131",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 14,
+      "left_id": "Q110",
+      "right_id": "Q107",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 15,
+      "left_id": "Q090",
+      "right_id": "Q062",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 16,
+      "left_id": "Q060",
+      "right_id": "Q031",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 17,
+      "left_id": "Q064",
+      "right_id": "Q046",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 18,
+      "left_id": "Q150",
+      "right_id": "Q123",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 19,
+      "left_id": "Q145",
+      "right_id": "Q140",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 20,
+      "left_id": "Q007",
+      "right_id": "Q136",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 21,
+      "left_id": "Q092",
+      "right_id": "Q103",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 22,
+      "left_id": "Q143",
+      "right_id": "Q049",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 23,
+      "left_id": "Q144",
+      "right_id": "Q068",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 24,
+      "left_id": "Q040",
+      "right_id": "Q020",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 25,
+      "left_id": "Q084",
+      "right_id": "Q048",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 26,
+      "left_id": "Q074",
+      "right_id": "Q091",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 27,
+      "left_id": "Q009",
+      "right_id": "Q108",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 28,
+      "left_id": "Q026",
+      "right_id": "Q036",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 29,
+      "left_id": "Q089",
+      "right_id": "Q051",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 30,
+      "left_id": "Q055",
+      "right_id": "Q038",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 31,
+      "left_id": "Q037",
+      "right_id": "Q017",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 32,
+      "left_id": "Q112",
+      "right_id": "Q100",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 33,
+      "left_id": "Q122",
+      "right_id": "Q010",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 34,
+      "left_id": "Q006",
+      "right_id": "Q002",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 35,
+      "left_id": "Q106",
+      "right_id": "Q128",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 36,
+      "left_id": "Q127",
+      "right_id": "Q098",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 37,
+      "left_id": "Q101",
+      "right_id": "Q113",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 38,
+      "left_id": "Q086",
+      "right_id": "Q039",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 39,
+      "left_id": "Q134",
+      "right_id": "Q109",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 40,
+      "left_id": "Q042",
+      "right_id": "Q118",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 41,
+      "left_id": "Q126",
+      "right_id": "Q070",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 42,
+      "left_id": "Q041",
+      "right_id": "Q056",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 43,
+      "left_id": "Q022",
+      "right_id": "Q139",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 44,
+      "left_id": "Q067",
+      "right_id": "Q120",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 45,
+      "left_id": "Q099",
+      "right_id": "Q033",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 46,
+      "left_id": "Q119",
+      "right_id": "Q005",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 47,
+      "left_id": "Q023",
+      "right_id": "Q045",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 48,
+      "left_id": "Q025",
+      "right_id": "Q135",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 49,
+      "left_id": "Q024",
+      "right_id": "Q146",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 50,
+      "left_id": "Q001",
+      "right_id": "Q063",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 51,
+      "left_id": "Q061",
+      "right_id": "Q130",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 52,
+      "left_id": "Q094",
+      "right_id": "Q104",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 53,
+      "left_id": "Q073",
+      "right_id": "Q083",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 54,
+      "left_id": "Q081",
+      "right_id": "Q079",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 55,
+      "left_id": "Q149",
+      "right_id": "Q096",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 56,
+      "left_id": "Q141",
+      "right_id": "Q115",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 57,
+      "left_id": "Q102",
+      "right_id": "Q019",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 58,
+      "left_id": "Q035",
+      "right_id": "Q082",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 59,
+      "left_id": "Q059",
+      "right_id": "Q021",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 60,
+      "left_id": "Q029",
+      "right_id": "Q011",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 61,
+      "left_id": "Q071",
+      "right_id": "Q004",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 62,
+      "left_id": "Q047",
+      "right_id": "Q028",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 63,
+      "left_id": "Q087",
+      "right_id": "Q069",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 64,
+      "left_id": "Q030",
+      "right_id": "Q016",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 65,
+      "left_id": "Q075",
+      "right_id": "Q054",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 66,
+      "left_id": "Q147",
+      "right_id": "Q072",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 67,
+      "left_id": "Q015",
+      "right_id": "Q050",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 68,
+      "left_id": "Q137",
+      "right_id": "Q012",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 69,
+      "left_id": "Q078",
+      "right_id": "Q148",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 70,
+      "left_id": "Q077",
+      "right_id": "Q013",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 71,
+      "left_id": "Q085",
+      "right_id": "Q052",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 72,
+      "left_id": "Q076",
+      "right_id": "Q008",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 73,
+      "left_id": "Q053",
+      "right_id": "Q142",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 74,
+      "left_id": "Q057",
+      "right_id": "Q058",
+      "winner_id": null
+    },
+    {
+      "annotator": "You",
+      "round": 3,
+      "trial": 75,
+      "left_id": "Q027",
+      "right_id": "Q117",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 1,
+      "left_id": "Q057",
+      "right_id": "Q003",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 2,
+      "left_id": "Q019",
+      "right_id": "Q095",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 3,
+      "left_id": "Q115",
+      "right_id": "Q089",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 4,
+      "left_id": "Q063",
+      "right_id": "Q049",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 5,
+      "left_id": "Q066",
+      "right_id": "Q012",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 6,
+      "left_id": "Q142",
+      "right_id": "Q113",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 7,
+      "left_id": "Q033",
+      "right_id": "Q086",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 8,
+      "left_id": "Q109",
+      "right_id": "Q069",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 9,
+      "left_id": "Q107",
+      "right_id": "Q128",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 10,
+      "left_id": "Q025",
+      "right_id": "Q005",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 11,
+      "left_id": "Q077",
+      "right_id": "Q043",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 12,
+      "left_id": "Q101",
+      "right_id": "Q045",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 13,
+      "left_id": "Q017",
+      "right_id": "Q065",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 14,
+      "left_id": "Q105",
+      "right_id": "Q051",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 15,
+      "left_id": "Q036",
+      "right_id": "Q050",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 16,
+      "left_id": "Q133",
+      "right_id": "Q136",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 17,
+      "left_id": "Q030",
+      "right_id": "Q032",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 18,
+      "left_id": "Q093",
+      "right_id": "Q021",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 19,
+      "left_id": "Q074",
+      "right_id": "Q037",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 20,
+      "left_id": "Q147",
+      "right_id": "Q099",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 21,
+      "left_id": "Q020",
+      "right_id": "Q048",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 22,
+      "left_id": "Q119",
+      "right_id": "Q138",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 23,
+      "left_id": "Q143",
+      "right_id": "Q038",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 24,
+      "left_id": "Q122",
+      "right_id": "Q018",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 25,
+      "left_id": "Q011",
+      "right_id": "Q131",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 26,
+      "left_id": "Q110",
+      "right_id": "Q084",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 27,
+      "left_id": "Q061",
+      "right_id": "Q056",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 28,
+      "left_id": "Q007",
+      "right_id": "Q088",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 29,
+      "left_id": "Q120",
+      "right_id": "Q042",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 30,
+      "left_id": "Q129",
+      "right_id": "Q039",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 31,
+      "left_id": "Q035",
+      "right_id": "Q116",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 32,
+      "left_id": "Q124",
+      "right_id": "Q085",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 33,
+      "left_id": "Q059",
+      "right_id": "Q098",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 34,
+      "left_id": "Q053",
+      "right_id": "Q140",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 35,
+      "left_id": "Q004",
+      "right_id": "Q123",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 36,
+      "left_id": "Q139",
+      "right_id": "Q146",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 37,
+      "left_id": "Q114",
+      "right_id": "Q141",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 38,
+      "left_id": "Q052",
+      "right_id": "Q103",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 39,
+      "left_id": "Q073",
+      "right_id": "Q130",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 40,
+      "left_id": "Q150",
+      "right_id": "Q044",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 41,
+      "left_id": "Q118",
+      "right_id": "Q097",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 42,
+      "left_id": "Q064",
+      "right_id": "Q102",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 43,
+      "left_id": "Q070",
+      "right_id": "Q029",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 44,
+      "left_id": "Q031",
+      "right_id": "Q078",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 45,
+      "left_id": "Q068",
+      "right_id": "Q096",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 46,
+      "left_id": "Q022",
+      "right_id": "Q006",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 47,
+      "left_id": "Q062",
+      "right_id": "Q076",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 48,
+      "left_id": "Q137",
+      "right_id": "Q126",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 49,
+      "left_id": "Q087",
+      "right_id": "Q014",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 50,
+      "left_id": "Q149",
+      "right_id": "Q002",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 51,
+      "left_id": "Q016",
+      "right_id": "Q125",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 52,
+      "left_id": "Q034",
+      "right_id": "Q117",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 53,
+      "left_id": "Q009",
+      "right_id": "Q144",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 54,
+      "left_id": "Q015",
+      "right_id": "Q121",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 55,
+      "left_id": "Q024",
+      "right_id": "Q094",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 56,
+      "left_id": "Q100",
+      "right_id": "Q090",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 57,
+      "left_id": "Q010",
+      "right_id": "Q055",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 58,
+      "left_id": "Q058",
+      "right_id": "Q071",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 59,
+      "left_id": "Q040",
+      "right_id": "Q081",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 60,
+      "left_id": "Q075",
+      "right_id": "Q127",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 61,
+      "left_id": "Q104",
+      "right_id": "Q046",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 62,
+      "left_id": "Q072",
+      "right_id": "Q027",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 63,
+      "left_id": "Q079",
+      "right_id": "Q134",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 64,
+      "left_id": "Q023",
+      "right_id": "Q083",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 65,
+      "left_id": "Q091",
+      "right_id": "Q135",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 66,
+      "left_id": "Q054",
+      "right_id": "Q026",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 67,
+      "left_id": "Q092",
+      "right_id": "Q013",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 68,
+      "left_id": "Q112",
+      "right_id": "Q008",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 69,
+      "left_id": "Q108",
+      "right_id": "Q067",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 70,
+      "left_id": "Q082",
+      "right_id": "Q047",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 71,
+      "left_id": "Q060",
+      "right_id": "Q001",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 72,
+      "left_id": "Q080",
+      "right_id": "Q111",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 73,
+      "left_id": "Q148",
+      "right_id": "Q132",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 74,
+      "left_id": "Q028",
+      "right_id": "Q041",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 1,
+      "trial": 75,
+      "left_id": "Q145",
+      "right_id": "Q106",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 1,
+      "left_id": "Q078",
+      "right_id": "Q073",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 2,
+      "left_id": "Q118",
+      "right_id": "Q065",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 3,
+      "left_id": "Q055",
+      "right_id": "Q021",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 4,
+      "left_id": "Q001",
+      "right_id": "Q102",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 5,
+      "left_id": "Q007",
+      "right_id": "Q089",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 6,
+      "left_id": "Q051",
+      "right_id": "Q018",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 7,
+      "left_id": "Q066",
+      "right_id": "Q010",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 8,
+      "left_id": "Q069",
+      "right_id": "Q092",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 9,
+      "left_id": "Q079",
+      "right_id": "Q111",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 10,
+      "left_id": "Q110",
+      "right_id": "Q106",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 11,
+      "left_id": "Q043",
+      "right_id": "Q061",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 12,
+      "left_id": "Q139",
+      "right_id": "Q150",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 13,
+      "left_id": "Q147",
+      "right_id": "Q105",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 14,
+      "left_id": "Q045",
+      "right_id": "Q135",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 15,
+      "left_id": "Q022",
+      "right_id": "Q132",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 16,
+      "left_id": "Q094",
+      "right_id": "Q039",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 17,
+      "left_id": "Q048",
+      "right_id": "Q119",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 18,
+      "left_id": "Q029",
+      "right_id": "Q149",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 19,
+      "left_id": "Q054",
+      "right_id": "Q081",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 20,
+      "left_id": "Q041",
+      "right_id": "Q040",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 21,
+      "left_id": "Q123",
+      "right_id": "Q046",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 22,
+      "left_id": "Q064",
+      "right_id": "Q072",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 23,
+      "left_id": "Q035",
+      "right_id": "Q127",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 24,
+      "left_id": "Q140",
+      "right_id": "Q005",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 25,
+      "left_id": "Q096",
+      "right_id": "Q032",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 26,
+      "left_id": "Q137",
+      "right_id": "Q006",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 27,
+      "left_id": "Q009",
+      "right_id": "Q141",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 28,
+      "left_id": "Q126",
+      "right_id": "Q026",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 29,
+      "left_id": "Q113",
+      "right_id": "Q099",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 30,
+      "left_id": "Q146",
+      "right_id": "Q133",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 31,
+      "left_id": "Q050",
+      "right_id": "Q120",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 32,
+      "left_id": "Q014",
+      "right_id": "Q074",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 33,
+      "left_id": "Q002",
+      "right_id": "Q004",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 34,
+      "left_id": "Q114",
+      "right_id": "Q028",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 35,
+      "left_id": "Q042",
+      "right_id": "Q057",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 36,
+      "left_id": "Q128",
+      "right_id": "Q138",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 37,
+      "left_id": "Q104",
+      "right_id": "Q116",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 38,
+      "left_id": "Q075",
+      "right_id": "Q101",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 39,
+      "left_id": "Q025",
+      "right_id": "Q060",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 40,
+      "left_id": "Q036",
+      "right_id": "Q013",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 41,
+      "left_id": "Q047",
+      "right_id": "Q095",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 42,
+      "left_id": "Q038",
+      "right_id": "Q145",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 43,
+      "left_id": "Q115",
+      "right_id": "Q129",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 44,
+      "left_id": "Q058",
+      "right_id": "Q134",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 45,
+      "left_id": "Q049",
+      "right_id": "Q027",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 46,
+      "left_id": "Q088",
+      "right_id": "Q084",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 47,
+      "left_id": "Q136",
+      "right_id": "Q144",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 48,
+      "left_id": "Q103",
+      "right_id": "Q130",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 49,
+      "left_id": "Q085",
+      "right_id": "Q112",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 50,
+      "left_id": "Q067",
+      "right_id": "Q097",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 51,
+      "left_id": "Q033",
+      "right_id": "Q063",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 52,
+      "left_id": "Q071",
+      "right_id": "Q108",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 53,
+      "left_id": "Q117",
+      "right_id": "Q056",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 54,
+      "left_id": "Q016",
+      "right_id": "Q091",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 55,
+      "left_id": "Q023",
+      "right_id": "Q148",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 56,
+      "left_id": "Q031",
+      "right_id": "Q142",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 57,
+      "left_id": "Q011",
+      "right_id": "Q125",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 58,
+      "left_id": "Q093",
+      "right_id": "Q052",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 59,
+      "left_id": "Q131",
+      "right_id": "Q121",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 60,
+      "left_id": "Q068",
+      "right_id": "Q053",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 61,
+      "left_id": "Q098",
+      "right_id": "Q012",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 62,
+      "left_id": "Q017",
+      "right_id": "Q019",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 63,
+      "left_id": "Q109",
+      "right_id": "Q024",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 64,
+      "left_id": "Q082",
+      "right_id": "Q062",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 65,
+      "left_id": "Q044",
+      "right_id": "Q077",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 66,
+      "left_id": "Q030",
+      "right_id": "Q070",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 67,
+      "left_id": "Q008",
+      "right_id": "Q037",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 68,
+      "left_id": "Q086",
+      "right_id": "Q003",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 69,
+      "left_id": "Q080",
+      "right_id": "Q059",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 70,
+      "left_id": "Q076",
+      "right_id": "Q124",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 71,
+      "left_id": "Q107",
+      "right_id": "Q020",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 72,
+      "left_id": "Q090",
+      "right_id": "Q034",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 73,
+      "left_id": "Q083",
+      "right_id": "Q087",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 74,
+      "left_id": "Q100",
+      "right_id": "Q122",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 2,
+      "trial": 75,
+      "left_id": "Q015",
+      "right_id": "Q143",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 1,
+      "left_id": "Q014",
+      "right_id": "Q115",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 2,
+      "left_id": "Q041",
+      "right_id": "Q060",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 3,
+      "left_id": "Q121",
+      "right_id": "Q016",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 4,
+      "left_id": "Q102",
+      "right_id": "Q076",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 5,
+      "left_id": "Q068",
+      "right_id": "Q085",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 6,
+      "left_id": "Q004",
+      "right_id": "Q146",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 7,
+      "left_id": "Q007",
+      "right_id": "Q100",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 8,
+      "left_id": "Q039",
+      "right_id": "Q086",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 9,
+      "left_id": "Q144",
+      "right_id": "Q127",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 10,
+      "left_id": "Q109",
+      "right_id": "Q134",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 11,
+      "left_id": "Q033",
+      "right_id": "Q119",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 12,
+      "left_id": "Q049",
+      "right_id": "Q143",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 13,
+      "left_id": "Q020",
+      "right_id": "Q040",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 14,
+      "left_id": "Q075",
+      "right_id": "Q053",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 15,
+      "left_id": "Q083",
+      "right_id": "Q073",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 16,
+      "left_id": "Q059",
+      "right_id": "Q064",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 17,
+      "left_id": "Q018",
+      "right_id": "Q138",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 18,
+      "left_id": "Q110",
+      "right_id": "Q107",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 19,
+      "left_id": "Q136",
+      "right_id": "Q032",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 20,
+      "left_id": "Q091",
+      "right_id": "Q090",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 21,
+      "left_id": "Q147",
+      "right_id": "Q035",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 22,
+      "left_id": "Q106",
+      "right_id": "Q128",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 23,
+      "left_id": "Q034",
+      "right_id": "Q003",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 24,
+      "left_id": "Q141",
+      "right_id": "Q118",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 25,
+      "left_id": "Q024",
+      "right_id": "Q044",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 26,
+      "left_id": "Q029",
+      "right_id": "Q011",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 27,
+      "left_id": "Q135",
+      "right_id": "Q048",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 28,
+      "left_id": "Q111",
+      "right_id": "Q137",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 29,
+      "left_id": "Q088",
+      "right_id": "Q065",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 30,
+      "left_id": "Q070",
+      "right_id": "Q126",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 31,
+      "left_id": "Q066",
+      "right_id": "Q117",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 32,
+      "left_id": "Q027",
+      "right_id": "Q097",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 33,
+      "left_id": "Q030",
+      "right_id": "Q074",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 34,
+      "left_id": "Q080",
+      "right_id": "Q043",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 35,
+      "left_id": "Q142",
+      "right_id": "Q042",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 36,
+      "left_id": "Q124",
+      "right_id": "Q046",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 37,
+      "left_id": "Q116",
+      "right_id": "Q019",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 38,
+      "left_id": "Q132",
+      "right_id": "Q025",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 39,
+      "left_id": "Q045",
+      "right_id": "Q023",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 40,
+      "left_id": "Q120",
+      "right_id": "Q099",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 41,
+      "left_id": "Q031",
+      "right_id": "Q009",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 42,
+      "left_id": "Q017",
+      "right_id": "Q108",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 43,
+      "left_id": "Q002",
+      "right_id": "Q047",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 44,
+      "left_id": "Q038",
+      "right_id": "Q055",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 45,
+      "left_id": "Q113",
+      "right_id": "Q101",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 46,
+      "left_id": "Q131",
+      "right_id": "Q022",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 47,
+      "left_id": "Q125",
+      "right_id": "Q077",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 48,
+      "left_id": "Q093",
+      "right_id": "Q089",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 49,
+      "left_id": "Q139",
+      "right_id": "Q112",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 50,
+      "left_id": "Q140",
+      "right_id": "Q145",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 51,
+      "left_id": "Q050",
+      "right_id": "Q015",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 52,
+      "left_id": "Q005",
+      "right_id": "Q081",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 53,
+      "left_id": "Q104",
+      "right_id": "Q072",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 54,
+      "left_id": "Q051",
+      "right_id": "Q082",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 55,
+      "left_id": "Q084",
+      "right_id": "Q008",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 56,
+      "left_id": "Q130",
+      "right_id": "Q061",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 57,
+      "left_id": "Q062",
+      "right_id": "Q133",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 58,
+      "left_id": "Q013",
+      "right_id": "Q012",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 59,
+      "left_id": "Q028",
+      "right_id": "Q095",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 60,
+      "left_id": "Q148",
+      "right_id": "Q078",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 61,
+      "left_id": "Q103",
+      "right_id": "Q098",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 62,
+      "left_id": "Q114",
+      "right_id": "Q001",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 63,
+      "left_id": "Q071",
+      "right_id": "Q067",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 64,
+      "left_id": "Q037",
+      "right_id": "Q092",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 65,
+      "left_id": "Q056",
+      "right_id": "Q105",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 66,
+      "left_id": "Q052",
+      "right_id": "Q006",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 67,
+      "left_id": "Q010",
+      "right_id": "Q122",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 68,
+      "left_id": "Q026",
+      "right_id": "Q036",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 69,
+      "left_id": "Q079",
+      "right_id": "Q021",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 70,
+      "left_id": "Q150",
+      "right_id": "Q123",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 71,
+      "left_id": "Q054",
+      "right_id": "Q063",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 72,
+      "left_id": "Q129",
+      "right_id": "Q094",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 73,
+      "left_id": "Q096",
+      "right_id": "Q149",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 74,
+      "left_id": "Q087",
+      "right_id": "Q069",
+      "winner_id": null
+    },
+    {
+      "annotator": "Alex",
+      "round": 3,
+      "trial": 75,
+      "left_id": "Q058",
+      "right_id": "Q057",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 1,
+      "left_id": "Q149",
+      "right_id": "Q137",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 2,
+      "left_id": "Q127",
+      "right_id": "Q075",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 3,
+      "left_id": "Q024",
+      "right_id": "Q094",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 4,
+      "left_id": "Q038",
+      "right_id": "Q110",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 5,
+      "left_id": "Q108",
+      "right_id": "Q029",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 6,
+      "left_id": "Q064",
+      "right_id": "Q102",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 7,
+      "left_id": "Q090",
+      "right_id": "Q100",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 8,
+      "left_id": "Q101",
+      "right_id": "Q115",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 9,
+      "left_id": "Q143",
+      "right_id": "Q055",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 10,
+      "left_id": "Q122",
+      "right_id": "Q126",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 11,
+      "left_id": "Q072",
+      "right_id": "Q027",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 12,
+      "left_id": "Q085",
+      "right_id": "Q008",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 13,
+      "left_id": "Q002",
+      "right_id": "Q049",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 14,
+      "left_id": "Q001",
+      "right_id": "Q060",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 15,
+      "left_id": "Q095",
+      "right_id": "Q112",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 16,
+      "left_id": "Q089",
+      "right_id": "Q082",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 17,
+      "left_id": "Q087",
+      "right_id": "Q056",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 18,
+      "left_id": "Q070",
+      "right_id": "Q150",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 19,
+      "left_id": "Q138",
+      "right_id": "Q063",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 20,
+      "left_id": "Q081",
+      "right_id": "Q007",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 21,
+      "left_id": "Q119",
+      "right_id": "Q020",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 22,
+      "left_id": "Q128",
+      "right_id": "Q096",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 23,
+      "left_id": "Q051",
+      "right_id": "Q105",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 24,
+      "left_id": "Q050",
+      "right_id": "Q037",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 25,
+      "left_id": "Q145",
+      "right_id": "Q044",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 26,
+      "left_id": "Q092",
+      "right_id": "Q013",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 27,
+      "left_id": "Q026",
+      "right_id": "Q129",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 28,
+      "left_id": "Q065",
+      "right_id": "Q022",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 29,
+      "left_id": "Q012",
+      "right_id": "Q066",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 30,
+      "left_id": "Q053",
+      "right_id": "Q062",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 31,
+      "left_id": "Q021",
+      "right_id": "Q093",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 32,
+      "left_id": "Q107",
+      "right_id": "Q140",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 33,
+      "left_id": "Q147",
+      "right_id": "Q099",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 34,
+      "left_id": "Q111",
+      "right_id": "Q058",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 35,
+      "left_id": "Q039",
+      "right_id": "Q088",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 36,
+      "left_id": "Q120",
+      "right_id": "Q042",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 37,
+      "left_id": "Q084",
+      "right_id": "Q023",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 38,
+      "left_id": "Q003",
+      "right_id": "Q134",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 39,
+      "left_id": "Q125",
+      "right_id": "Q016",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 40,
+      "left_id": "Q136",
+      "right_id": "Q133",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 41,
+      "left_id": "Q148",
+      "right_id": "Q067",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 42,
+      "left_id": "Q046",
+      "right_id": "Q104",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 43,
+      "left_id": "Q118",
+      "right_id": "Q057",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 44,
+      "left_id": "Q006",
+      "right_id": "Q071",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 45,
+      "left_id": "Q032",
+      "right_id": "Q030",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 46,
+      "left_id": "Q019",
+      "right_id": "Q033",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 47,
+      "left_id": "Q146",
+      "right_id": "Q139",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 48,
+      "left_id": "Q043",
+      "right_id": "Q048",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 49,
+      "left_id": "Q041",
+      "right_id": "Q028",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 50,
+      "left_id": "Q132",
+      "right_id": "Q031",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 51,
+      "left_id": "Q098",
+      "right_id": "Q059",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 52,
+      "left_id": "Q106",
+      "right_id": "Q077",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 53,
+      "left_id": "Q061",
+      "right_id": "Q014",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 54,
+      "left_id": "Q091",
+      "right_id": "Q135",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 55,
+      "left_id": "Q097",
+      "right_id": "Q083",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 56,
+      "left_id": "Q131",
+      "right_id": "Q040",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 57,
+      "left_id": "Q052",
+      "right_id": "Q103",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 58,
+      "left_id": "Q079",
+      "right_id": "Q054",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 59,
+      "left_id": "Q069",
+      "right_id": "Q086",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 60,
+      "left_id": "Q123",
+      "right_id": "Q045",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 61,
+      "left_id": "Q034",
+      "right_id": "Q078",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 62,
+      "left_id": "Q047",
+      "right_id": "Q018",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 63,
+      "left_id": "Q116",
+      "right_id": "Q035",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 64,
+      "left_id": "Q036",
+      "right_id": "Q073",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 65,
+      "left_id": "Q109",
+      "right_id": "Q142",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 66,
+      "left_id": "Q005",
+      "right_id": "Q025",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 67,
+      "left_id": "Q080",
+      "right_id": "Q011",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 68,
+      "left_id": "Q010",
+      "right_id": "Q068",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 69,
+      "left_id": "Q117",
+      "right_id": "Q074",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 70,
+      "left_id": "Q015",
+      "right_id": "Q130",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 71,
+      "left_id": "Q114",
+      "right_id": "Q141",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 72,
+      "left_id": "Q113",
+      "right_id": "Q004",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 73,
+      "left_id": "Q009",
+      "right_id": "Q144",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 74,
+      "left_id": "Q076",
+      "right_id": "Q121",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 1,
+      "trial": 75,
+      "left_id": "Q124",
+      "right_id": "Q017",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 1,
+      "left_id": "Q145",
+      "right_id": "Q138",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 2,
+      "left_id": "Q136",
+      "right_id": "Q069",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 3,
+      "left_id": "Q115",
+      "right_id": "Q129",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 4,
+      "left_id": "Q106",
+      "right_id": "Q064",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 5,
+      "left_id": "Q071",
+      "right_id": "Q108",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 6,
+      "left_id": "Q013",
+      "right_id": "Q034",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 7,
+      "left_id": "Q022",
+      "right_id": "Q132",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 8,
+      "left_id": "Q057",
+      "right_id": "Q133",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 9,
+      "left_id": "Q061",
+      "right_id": "Q010",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 10,
+      "left_id": "Q046",
+      "right_id": "Q075",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 11,
+      "left_id": "Q073",
+      "right_id": "Q105",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 12,
+      "left_id": "Q032",
+      "right_id": "Q101",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 13,
+      "left_id": "Q003",
+      "right_id": "Q146",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 14,
+      "left_id": "Q042",
+      "right_id": "Q027",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 15,
+      "left_id": "Q090",
+      "right_id": "Q144",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 16,
+      "left_id": "Q096",
+      "right_id": "Q050",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 17,
+      "left_id": "Q006",
+      "right_id": "Q137",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 18,
+      "left_id": "Q016",
+      "right_id": "Q028",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 19,
+      "left_id": "Q062",
+      "right_id": "Q082",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 20,
+      "left_id": "Q140",
+      "right_id": "Q104",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 21,
+      "left_id": "Q033",
+      "right_id": "Q063",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 22,
+      "left_id": "Q035",
+      "right_id": "Q043",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 23,
+      "left_id": "Q039",
+      "right_id": "Q107",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 24,
+      "left_id": "Q058",
+      "right_id": "Q015",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 25,
+      "left_id": "Q004",
+      "right_id": "Q002",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 26,
+      "left_id": "Q018",
+      "right_id": "Q113",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 27,
+      "left_id": "Q001",
+      "right_id": "Q147",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 28,
+      "left_id": "Q056",
+      "right_id": "Q117",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 29,
+      "left_id": "Q124",
+      "right_id": "Q076",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 30,
+      "left_id": "Q128",
+      "right_id": "Q139",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 31,
+      "left_id": "Q020",
+      "right_id": "Q092",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 32,
+      "left_id": "Q065",
+      "right_id": "Q118",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 33,
+      "left_id": "Q072",
+      "right_id": "Q024",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 34,
+      "left_id": "Q121",
+      "right_id": "Q131",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 35,
+      "left_id": "Q074",
+      "right_id": "Q014",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 36,
+      "left_id": "Q086",
+      "right_id": "Q059",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 37,
+      "left_id": "Q135",
+      "right_id": "Q150",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 38,
+      "left_id": "Q052",
+      "right_id": "Q066",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 39,
+      "left_id": "Q098",
+      "right_id": "Q120",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 40,
+      "left_id": "Q134",
+      "right_id": "Q123",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 41,
+      "left_id": "Q080",
+      "right_id": "Q091",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 42,
+      "left_id": "Q041",
+      "right_id": "Q078",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 43,
+      "left_id": "Q093",
+      "right_id": "Q126",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 44,
+      "left_id": "Q149",
+      "right_id": "Q087",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 45,
+      "left_id": "Q116",
+      "right_id": "Q023",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 46,
+      "left_id": "Q040",
+      "right_id": "Q143",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 47,
+      "left_id": "Q030",
+      "right_id": "Q094",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 48,
+      "left_id": "Q060",
+      "right_id": "Q127",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 49,
+      "left_id": "Q048",
+      "right_id": "Q119",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 50,
+      "left_id": "Q112",
+      "right_id": "Q085",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 51,
+      "left_id": "Q130",
+      "right_id": "Q009",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 52,
+      "left_id": "Q097",
+      "right_id": "Q067",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 53,
+      "left_id": "Q068",
+      "right_id": "Q053",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 54,
+      "left_id": "Q012",
+      "right_id": "Q036",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 55,
+      "left_id": "Q019",
+      "right_id": "Q017",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 56,
+      "left_id": "Q148",
+      "right_id": "Q100",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 57,
+      "left_id": "Q111",
+      "right_id": "Q079",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 58,
+      "left_id": "Q055",
+      "right_id": "Q109",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 59,
+      "left_id": "Q081",
+      "right_id": "Q054",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 60,
+      "left_id": "Q084",
+      "right_id": "Q088",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 61,
+      "left_id": "Q142",
+      "right_id": "Q031",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 62,
+      "left_id": "Q141",
+      "right_id": "Q110",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 63,
+      "left_id": "Q102",
+      "right_id": "Q125",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 64,
+      "left_id": "Q025",
+      "right_id": "Q038",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 65,
+      "left_id": "Q049",
+      "right_id": "Q114",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 66,
+      "left_id": "Q103",
+      "right_id": "Q045",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 67,
+      "left_id": "Q005",
+      "right_id": "Q083",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 68,
+      "left_id": "Q089",
+      "right_id": "Q007",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 69,
+      "left_id": "Q044",
+      "right_id": "Q077",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 70,
+      "left_id": "Q026",
+      "right_id": "Q011",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 71,
+      "left_id": "Q095",
+      "right_id": "Q047",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 72,
+      "left_id": "Q037",
+      "right_id": "Q008",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 73,
+      "left_id": "Q029",
+      "right_id": "Q051",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 74,
+      "left_id": "Q099",
+      "right_id": "Q122",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 2,
+      "trial": 75,
+      "left_id": "Q021",
+      "right_id": "Q070",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 1,
+      "left_id": "Q006",
+      "right_id": "Q044",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 2,
+      "left_id": "Q004",
+      "right_id": "Q028",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 3,
+      "left_id": "Q034",
+      "right_id": "Q003",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 4,
+      "left_id": "Q038",
+      "right_id": "Q055",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 5,
+      "left_id": "Q012",
+      "right_id": "Q037",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 6,
+      "left_id": "Q134",
+      "right_id": "Q109",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 7,
+      "left_id": "Q121",
+      "right_id": "Q090",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 8,
+      "left_id": "Q081",
+      "right_id": "Q046",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 9,
+      "left_id": "Q070",
+      "right_id": "Q126",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 10,
+      "left_id": "Q009",
+      "right_id": "Q064",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 11,
+      "left_id": "Q085",
+      "right_id": "Q024",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 12,
+      "left_id": "Q051",
+      "right_id": "Q100",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 13,
+      "left_id": "Q125",
+      "right_id": "Q047",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 14,
+      "left_id": "Q069",
+      "right_id": "Q087",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 15,
+      "left_id": "Q077",
+      "right_id": "Q067",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 16,
+      "left_id": "Q033",
+      "right_id": "Q042",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 17,
+      "left_id": "Q138",
+      "right_id": "Q018",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 18,
+      "left_id": "Q025",
+      "right_id": "Q071",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 19,
+      "left_id": "Q107",
+      "right_id": "Q110",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 20,
+      "left_id": "Q145",
+      "right_id": "Q140",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 21,
+      "left_id": "Q036",
+      "right_id": "Q026",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 22,
+      "left_id": "Q098",
+      "right_id": "Q111",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 23,
+      "left_id": "Q050",
+      "right_id": "Q015",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 24,
+      "left_id": "Q019",
+      "right_id": "Q068",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 25,
+      "left_id": "Q096",
+      "right_id": "Q149",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 26,
+      "left_id": "Q103",
+      "right_id": "Q119",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 27,
+      "left_id": "Q057",
+      "right_id": "Q058",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 28,
+      "left_id": "Q095",
+      "right_id": "Q132",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 29,
+      "left_id": "Q021",
+      "right_id": "Q124",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 30,
+      "left_id": "Q027",
+      "right_id": "Q030",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 31,
+      "left_id": "Q053",
+      "right_id": "Q116",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 32,
+      "left_id": "Q045",
+      "right_id": "Q023",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 33,
+      "left_id": "Q032",
+      "right_id": "Q072",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 34,
+      "left_id": "Q123",
+      "right_id": "Q150",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 35,
+      "left_id": "Q084",
+      "right_id": "Q005",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 36,
+      "left_id": "Q043",
+      "right_id": "Q080",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 37,
+      "left_id": "Q091",
+      "right_id": "Q035",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 38,
+      "left_id": "Q129",
+      "right_id": "Q074",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 39,
+      "left_id": "Q048",
+      "right_id": "Q088",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 40,
+      "left_id": "Q082",
+      "right_id": "Q076",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 41,
+      "left_id": "Q115",
+      "right_id": "Q112",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 42,
+      "left_id": "Q127",
+      "right_id": "Q059",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 43,
+      "left_id": "Q113",
+      "right_id": "Q101",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 44,
+      "left_id": "Q092",
+      "right_id": "Q137",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 45,
+      "left_id": "Q105",
+      "right_id": "Q065",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 46,
+      "left_id": "Q020",
+      "right_id": "Q040",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 47,
+      "left_id": "Q083",
+      "right_id": "Q073",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 48,
+      "left_id": "Q008",
+      "right_id": "Q131",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 49,
+      "left_id": "Q062",
+      "right_id": "Q102",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 50,
+      "left_id": "Q063",
+      "right_id": "Q141",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 51,
+      "left_id": "Q139",
+      "right_id": "Q136",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 52,
+      "left_id": "Q114",
+      "right_id": "Q146",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 53,
+      "left_id": "Q060",
+      "right_id": "Q013",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 54,
+      "left_id": "Q010",
+      "right_id": "Q122",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 55,
+      "left_id": "Q016",
+      "right_id": "Q079",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 56,
+      "left_id": "Q120",
+      "right_id": "Q117",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 57,
+      "left_id": "Q049",
+      "right_id": "Q143",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 58,
+      "left_id": "Q078",
+      "right_id": "Q148",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 59,
+      "left_id": "Q056",
+      "right_id": "Q075",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 60,
+      "left_id": "Q089",
+      "right_id": "Q147",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 61,
+      "left_id": "Q094",
+      "right_id": "Q017",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 62,
+      "left_id": "Q011",
+      "right_id": "Q029",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 63,
+      "left_id": "Q144",
+      "right_id": "Q052",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 64,
+      "left_id": "Q086",
+      "right_id": "Q039",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 65,
+      "left_id": "Q118",
+      "right_id": "Q135",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 66,
+      "left_id": "Q031",
+      "right_id": "Q041",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 67,
+      "left_id": "Q128",
+      "right_id": "Q106",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 68,
+      "left_id": "Q108",
+      "right_id": "Q022",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 69,
+      "left_id": "Q133",
+      "right_id": "Q093",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 70,
+      "left_id": "Q007",
+      "right_id": "Q054",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 71,
+      "left_id": "Q061",
+      "right_id": "Q130",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 72,
+      "left_id": "Q142",
+      "right_id": "Q002",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 73,
+      "left_id": "Q099",
+      "right_id": "Q066",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 74,
+      "left_id": "Q097",
+      "right_id": "Q001",
+      "winner_id": null
+    },
+    {
+      "annotator": "Sam",
+      "round": 3,
+      "trial": 75,
+      "left_id": "Q104",
+      "right_id": "Q014",
+      "winner_id": null
+    }
+  ]
+}

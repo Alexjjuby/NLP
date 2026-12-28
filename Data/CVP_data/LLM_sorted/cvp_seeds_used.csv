@@ -1,0 +1,11 @@
+seed_type,question_id,bt_strength,question
+positive,Q041,5.931204426586247,"I wanted to ask, regarding the match, in the second set you had a few match points at 5-3, and then at 5-4 you were serving, and then it got pushed to the tiebreak. So what were your thoughts during that momentum shift, and how did you pull yourself through that?"
+positive,Q060,6.940288423939255,"Looking at the numbers from today's match, you won 73% of your first-serve points. You also won 68% of your second-serve return points. How important was it to play first-strike tennis against Sebastian, and what did you do to be the aggressor in the majority of rallies?"
+positive,Q043,4.565076074194545,You had 20 aces today. How important is that serve on this surface in these conditions?
+positive,Q012,4.796294286372281,"Have you ever hit a backhand volley like that before, that spins back?"
+positive,Q053,4.813440875798755,"You had quite a few 30-Alls and deuces on Novak's service games. You only managed to open up two break points. Were you disappointed on how you played on the pressure points, specifically on his serve?"
+negative,Q146,-3.767505283135937,What's your favorite thing about Melbourne?
+negative,Q150,-3.3202695215803186,What are you reading at the moment?
+negative,Q084,-6.325002833191415,"The last few months you've also been big on TikTok. I'm curious, how comfortable are you at dancing on camera?"
+negative,Q120,-3.3179886602231976,Rublev was saying you like to read a lot. Can you tell us what do you like to read and what has been your most inspirational book you loved?
+negative,Q091,-7.788845234506096,"So going back to you being a singer in a band, what is your go-to karaoke song?"

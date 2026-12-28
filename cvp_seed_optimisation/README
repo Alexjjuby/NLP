@@ -1,0 +1,5 @@
+Seed set size (10–50 questions per pole) had no meaningful effect on agreement with human rankings. 
+Across 10×5 repeated stratified cross-validation, mean Spearman ρ ranged from .727 to .743, and no 
+pairwise difference was significant (corrected resampled t-tests, Holm-adjusted, all p = 1.00; smallest 
+unadjusted p = .17). Seed size explained under 1% of the variance in per-fold correlations, against 94% 
+explained by the composition of the validation fold. We therefore used the smallest set, n = 10.

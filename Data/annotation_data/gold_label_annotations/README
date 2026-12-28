@@ -1,0 +1,13 @@
+question_ids.csv
+    A list of only the question_id and its respective text
+
+question_split.csv
+    A list of question_id and whether it is a train/test question
+
+train_questions.csv
+    Are the questions we use to find the optimal amount of CVP seeds 
+    These have Gold Labels which are ONLY used when calculating optimal seed phrase quantity
+
+test_questions.csv
+    Are the questions the trained CVP model will be applied to.
+    These are the questions that will be compared for Human, Perplexity and CVP

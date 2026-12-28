@@ -1,0 +1,8 @@
+# Original Tiebreaker corpus
+/Data/tiebreaker_data/
+
+# Raw scraped tennis questions and scraping cache
+/Data/CVP_data/all_data/
+
+# we do not want to save the fitted Bayesian model
+*.rds
