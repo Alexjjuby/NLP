@@ -61,11 +61,20 @@ project/
 The analysis was run on UCloud using 32 core machines. While this is not a necessity for running the analysis, it does indeed speed up the CVP fitting in particular. 
 
 ## 🛠️ Setup
-Prior to running the code, run the following code below to (1) create a virtual environment (venv) and (2) download the required packages.
+Prior to running the code, run the following code below to (1) create a virtual environment (venv) and (2) download the required packages in Python.
 
 ```{python}
 bash setup.sh
 ```
+The Bayesian analysis and visualisations were conducted using the following R packages:
+
+| Package  | Version |
+|----------|---------|
+| brms     | 2.24.1  |
+| ggplot2  | 4.0.5   |
+| bayesplot| 1.17.0  |
+| dplyr    | 1.2.1   |
+| tidyr    | 1.3.2   |
 
 ## 🚀 Usage
 
