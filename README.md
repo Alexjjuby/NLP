@@ -1,6 +1,6 @@
 # Game, Set, Match: Investigating gender bias in sports journalism using CVP
 
-## 📖 About
+## About
 
 This repository contains the data and code needed to run the analysis in the following paper [insert super cool paper]. 
 
@@ -19,7 +19,7 @@ The following repository is organized as such:
 | ```Scripts/```  | python and R scripts related to the project  |
 
 
-More specifically, it is structured in the following way: 
+It is structured in the following way: 
 
 ```text
 project/
@@ -56,11 +56,11 @@ project/
     └── Plots/
 ```
 
-## 💻 Technical Requirements
+## Technical Requirements
 
 The analysis was run on UCloud using 32 core machines. While this is not a necessity for running the analysis, it does indeed speed up the CVP fitting in particular. 
 
-## 🛠️ Setup
+## Setup
 Prior to running the code, run the following code below to (1) create a virtual environment (venv) and (2) download the required packages in Python.
 
 ```{python}
@@ -76,7 +76,7 @@ The Bayesian analysis and visualisations were conducted using the following R pa
 | dplyr    | 1.2.1   |
 | tidyr    | 1.3.2   |
 
-## 🚀 Usage
+## Usage
 
 To run any script in the Scripts folder, you can type specify the script's path in the terminal (with the .venv active):
 
@@ -91,6 +91,6 @@ python Scripts/CVP/CVP_fitting.py
 deactivate
 ```
 
-## 🌟 Acknowledgements
+## Acknowledgements
 
 Thanks to Mina for making a very nice template for this! :D
