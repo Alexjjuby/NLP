@@ -2,10 +2,11 @@
 
 ## About
 
-This repository contains the data and code needed to run the analysis in the following paper [insert super cool paper]. 
+This repository contains the code needed to run the analysis for the NLP Exam (2027), specifically for our report: "Game, Set, Match: Investigating gender bias in sports journalism using CVP". 
 
 The data was obtained from Fu et al. (2016), which contains ~6,500 interview questions addressed to 167 female and 191 male players. For more information, see the following website: https://www.cs.cornell.edu/~liye/tennis.html
 
+A scraping script has been made available which was used to collect additional data to construct the seed phrases used in Concept Vector Projection (CVP). Otherwise, the specified seed phrases has been made available in the report. 
 
 
 ## Project overview
@@ -76,6 +77,8 @@ The Bayesian analysis and visualisations were conducted using the following R pa
 | dplyr    | 1.2.1   |
 | tidyr    | 1.3.2   |
 
+These packages must be manually downloaded separately from the requirements.txt file since that only contains the Python packages. 
+
 ## Usage
 
 To run any script in the Scripts folder, you can type specify the script's path in the terminal (with the .venv active):
@@ -90,6 +93,8 @@ python Scripts/CVP/CVP_fitting.py
 # quit env 
 deactivate
 ```
+
+Please note that paths (working directories) might have to be corrected.
 
 ## Acknowledgements
 
