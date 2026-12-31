@@ -1,5 +1,5 @@
-# go to NLP folder
-cd NLP
+# go to project folder
+cd AlexAnders/NLP
 
 # create virtual environment
 python -m venv .venv 
