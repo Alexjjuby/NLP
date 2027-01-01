@@ -62,6 +62,12 @@ project/
 The analysis was run on UCloud using 32 core machines. While this is not a necessity for running the analysis, it does indeed speed up the CVP fitting in particular. 
 
 ## Setup
+To pull the Github repo, write the following in the terminal:
+
+```{python}
+git pull https://github.com/Alexjjuby/NLP.git
+```
+
 Prior to running the code, run the following code below to (1) create a virtual environment (venv) and (2) download the required packages in Python.
 
 ```{python}
